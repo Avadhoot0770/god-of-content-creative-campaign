@@ -4,39 +4,47 @@ A conversion-focused, 15-second (`450 frames @ 30 FPS`) vertical **9:16 (`1080 �
 
 ---
 
-## Project Overview & Campaign Objective
+## Campaign Overview & Creative Strategy
 
-- **Brand:** God of Content (`godofcontent.com`)
-- **Campaign Objective:** Drive qualified website visits and encourage product exploration for business owners managing their own social media content.
+- **Brand:** God of Content (`https://godofcontent.com/`)
+- **Campaign Objective:** Drive qualified website visits and encourage product exploration among business owners managing their own social media content.
 - **Target Audience:** Small and medium business owners, startup founders, and entrepreneurs.
+- **Core Pain Point:** Business owners spend excessive time figuring out what to publish, writing captions, and maintaining consistent social media content.
 - **Core Message:** *Run your business, not a content department.*
-- **Visual Reference:** Styled after `04 — Instagram Feed Ad — Master Final` (`reference-ad.png`), preserving the brand palette (`#17141F`, `#D32138`, `#F97A16`, `#F8F5F2`, `#F3E9E5`, `#443E4A`, `#FFFFFF`), `Inter` typography (`400`–`800`), and official logo (`logo.png`).
+- **Visual Consistency:** Derived directly from the approved `04 — Instagram Feed Ad — Master Final` (`./reference-ad.png`), preserving its warm off-white palette (`#F8F5F2`, `#F3E9E5`), brand accents (`#17141F`, `#D32138`, `#F97A16`), `Inter` typography (`400`–`800`), and official supplied logo (`./logo.png`).
 
 ### Storyboard & Timing (`30 FPS`)
 
-| Scene | Time | Frames | Duration | Focus |
+| Scene | Time | Frames | Duration | Visual & Motion Direction |
 | :--- | :--- | :--- | :--- | :--- |
-| **01 — Hook** | `0.0s – 3.0s` | `0 – 90` | `90 frames (3.0s)` | Scroll-stopping contrast headline & brand anchor |
-| **02 — The Daily Chaos** | `3.0s – 6.0s` | `90 – 180` | `90 frames (3.0s)` | Three floating pain-point cards with spring disorder |
-| **03 — Transformation** | `6.0s – 10.0s` | `180 – 300` | `120 frames (4.0s)` | Chaos-to-clarity morph into conceptual Content Calendar |
-| **04 — Benefit & CTA** | `10.0s – 15.0s` | `300 – 450` | `150 frames (5.0s)` | Staggered benefits, payoff headline & `Start for free →` CTA |
+| **01 — Hook** | `0.0s – 3.0s` | `0 – 90` | `90 frames (3.0s)` | Official logo + `BUILT FOR BUSINESS OWNERS` badge in upper safe zone; staggered masked reveals for *"Run your business. Not a content department."* |
+| **02 — The Daily Chaos** | `3.0s – 6.0s` | `90 – 180` | `90 frames (3.0s)` | `THE DAILY CHAOS` container with three spring-animated floating cards entering from left, right, and bottom with subtle rotation |
+| **03 — Transformation** | `6.0s – 10.0s` | `180 – 300` | `120 frames (4.0s)` | *"From chaos to clarity."* morphing scattered cards through an orange-to-red gradient orb into a conceptual `Content Calendar` (`MON`, `WED`, `FRI`) |
+| **04 — Benefit & CTA** | `10.0s – 15.0s` | `300 – 450` | `150 frames (5.0s)` | Staggered benefits, payoff headline (*"Less content chaos. More business focus."*), and **`Start for free →`** CTA visible for `2.53s` (`frames 374–450`) |
 
 ---
 
-## Final Deliverables
+## Visual Previews
 
-- `output/God-of-Content-Instagram-Reel-Final.mp4` — Final `1080 × 1920`, `30 FPS`, `15.0s` (`450 frames`), `H.264` + `AAC`, standard SDR (`yuv420p`)
-- `output/God-of-Content-Reel-Cover.png` — High-resolution `1080 × 1920` Reel cover frame (frame 55)
-- `reference-ad.png` & `logo.png` — Original reference Instagram Feed Ad and official brand logo
-- `SKILL.md` — Reusable AI creative generation skill specification
-- `templates/campaign-input.template.json` — Configurable campaign input template with example values
-- `REUSABLE_CREATIVE_WORKFLOW.md` — Step-by-step playbook for adapting this workflow to another brand
-- `DESIGN_RATIONALE.md` — Creative strategy, safe-zone, visual transformation, and CTA rationale
-- `PROMPTS_USED.md` — Accurate log of the prompt and AI-assisted development steps
+| Approved Static Reference (`reference-ad.png`) | Rendered Reel Cover (`output/God-of-Content-Reel-Cover.png`) |
+| :---: | :---: |
+| <img src="./reference-ad.png" alt="Instagram Feed Ad Master Final Reference" width="320" /> | <img src="./output/God-of-Content-Reel-Cover.png" alt="God of Content Reel Cover Frame" width="220" /> |
+
+- **Final Rendered Video:** [God-of-Content-Instagram-Reel-Final.mp4](./output/God-of-Content-Instagram-Reel-Final.mp4)
 
 ---
 
-## Setup & Preview Instructions
+## Technical Specifications
+
+- **Resolution:** `1080 × 1920 px` (`9:16` vertical)
+- **Frame Rate:** `30 FPS`
+- **Duration:** `15.0 seconds` (`450 frames`)
+- **Format / Codecs:** `MP4` (`H.264` video, `AAC` audio, `yuv420p` standard SDR)
+- **Safe Zones:** `top: 220px`, `bottom: 360px`, `left: 84px`, `right: 112px`
+
+---
+
+## Installation & Rendering Commands
 
 ### 1. Install Dependencies
 
@@ -44,13 +52,13 @@ A conversion-focused, 15-second (`450 frames @ 30 FPS`) vertical **9:16 (`1080 �
 npm install
 ```
 
-### 2. Launch Remotion Studio (Interactive Preview)
+### 2. Preview in Remotion Studio
 
 ```bash
 npm run studio
 ```
 
-Open the Remotion Studio URL in your browser and set the preview width to ~360px to verify mobile readability and Instagram Reels safe zones.
+Open Remotion Studio in your browser and preview at ~360px width to verify mobile readability and Instagram Reels safe zones.
 
 ### 3. Typecheck
 
@@ -61,7 +69,7 @@ npm run typecheck
 ### 4. Render Cover Image & Final MP4
 
 ```bash
-# Regenerate the programmatic audio bed (optional)
+# Regenerate the original programmatic audio bed (optional)
 npm run audio
 
 # Render the cover image
@@ -73,15 +81,22 @@ npm run render
 
 ---
 
-## Reusable Workflow (Adapting for Another Brand)
+## Reusable AI Workflow & Adaptation
 
-This project is structured so you can adapt it to any brand without rewriting the animation engine. See [SKILL.md](./SKILL.md) and [REUSABLE_CREATIVE_WORKFLOW.md](./REUSABLE_CREATIVE_WORKFLOW.md) for the full playbook:
+This repository includes a modular, reusable creative pipeline for adapting this Reel architecture to other brands:
 
-1. Copy `templates/campaign-input.template.json` to plan the new brand's palette, audience, storyboard copy, and CTA.
-2. Replace `public/assets/logo.png` with the new brand's official logo.
-3. Update `src/config/brand.ts` and `src/config/campaign.ts`.
-4. Adjust SFX timestamps in `scripts/generate-audio.mjs` if scene durations change, then run `npm run audio`.
-5. Run `npm run typecheck`, preview in `npm run studio`, and render with `npm run render:cover && npm run render`.
+- **Reusable Agent Skill:** [skills/creative-campaign/SKILL.md](./skills/creative-campaign/SKILL.md)
+- **Campaign Input Template:** [templates/campaign-input.template.json](./templates/campaign-input.template.json)
+- **Workflow Playbook:** [REUSABLE_CREATIVE_WORKFLOW.md](./REUSABLE_CREATIVE_WORKFLOW.md)
+- **Design Rationale:** [DESIGN_RATIONALE.md](./DESIGN_RATIONALE.md)
+- **Prompt & QA Log:** [PROMPTS_USED.md](./PROMPTS_USED.md)
+
+To adapt for another brand:
+1. Plan the new brand's palette, audience, and storyboard copy using [templates/campaign-input.template.json](./templates/campaign-input.template.json).
+2. Replace `./public/assets/logo.png` with the new brand's official logo.
+3. Update [src/config/brand.ts](./src/config/brand.ts) and [src/config/campaign.ts](./src/config/campaign.ts).
+4. Adjust SFX timings in [scripts/generate-audio.mjs](./scripts/generate-audio.mjs) if scene durations change, then run `npm run audio`.
+5. Run `npm run typecheck`, inspect preview stills, and render with `npm run render:cover && npm run render`.
 
 ---
 
@@ -97,6 +112,9 @@ This project is structured so you can adapt it to any brand without rewriting th
 │   └── reference-feed-ad.png     # Master Final Instagram Feed Ad reference
 ├── scripts/
 │   └── generate-audio.mjs        # Deterministic audio & SFX synthesizer
+├── skills/
+│   └── creative-campaign/
+│       └── SKILL.md              # Reusable AI creative campaign skill
 ├── src/
 │   ├── components/               # BrandHeader, MaskedText, ReelShell
 │   ├── config/                   # brand.ts, campaign.ts
@@ -107,10 +125,9 @@ This project is structured so you can adapt it to any brand without rewriting th
 │   └── index.ts                  # Remotion entry point
 ├── templates/
 │   └── campaign-input.template.json
-├── SKILL.md
 ├── DESIGN_RATIONALE.md
-├── REUSABLE_CREATIVE_WORKFLOW.md
 ├── PROMPTS_USED.md
+├── REUSABLE_CREATIVE_WORKFLOW.md
 ├── remotion.config.ts
 ├── tsconfig.json
 └── package.json
@@ -118,4 +135,4 @@ This project is structured so you can adapt it to any brand without rewriting th
 
 ## Audio Attribution
 
-All audio in `public/assets/audio-bed.wav` is **original and programmatically synthesized** via `scripts/generate-audio.mjs` (no copyrighted commercial music or third-party unlicensed audio assets). The advertisement is also designed to remain fully understandable with sound muted.
+All audio in `./public/assets/audio-bed.wav` is **original and programmatically synthesized** via [scripts/generate-audio.mjs](./scripts/generate-audio.mjs) (no copyrighted commercial music or third-party unlicensed audio assets). The advertisement remains fully understandable with sound muted.

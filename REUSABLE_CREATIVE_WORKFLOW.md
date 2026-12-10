@@ -1,6 +1,6 @@
 # Reusable Creative Workflow — Remotion Performance Ad Pipeline
 
-This document outlines the repeatable, configuration-driven workflow used to produce conversion-focused 9:16 Instagram Reels in Remotion. See also [SKILL.md](./SKILL.md) and [templates/campaign-input.template.json](./templates/campaign-input.template.json).
+This document outlines the repeatable, configuration-driven workflow used to produce conversion-focused 9:16 Instagram Reels in Remotion. See also [skills/creative-campaign/SKILL.md](./skills/creative-campaign/SKILL.md) and [templates/campaign-input.template.json](./templates/campaign-input.template.json).
 
 ---
 
