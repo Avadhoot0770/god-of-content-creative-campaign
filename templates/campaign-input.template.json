@@ -1,0 +1,83 @@
+{
+  "brand": {
+    "name": "Example Brand",
+    "website": "https://example.com/",
+    "logoPath": "assets/logo.png",
+    "palette": {
+      "primaryDark": "#111827",
+      "primaryAccent": "#2563EB",
+      "secondaryAccent": "#06B6D4",
+      "warmBg": "#F8FAFC",
+      "surfaceBg": "#EFF6FF",
+      "supportingText": "#475569",
+      "mutedText": "#64748B",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "fontFamily": "Inter",
+      "weights": [400, 500, 600, 700, 800]
+    }
+  },
+  "targetAudience": {
+    "badge": "BUILT FOR OPERATIONS TEAMS",
+    "personas": [
+      "Operations managers",
+      "Small business founders",
+      "Finance & ops leads"
+    ],
+    "corePainPoint": "Teams waste hours chasing manual spreadsheet updates and status emails."
+  },
+  "reelSpec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 450,
+    "durationSeconds": 15
+  },
+  "storyboard": {
+    "scene01_hook": {
+      "durationSeconds": "0-3",
+      "frames": "0-90",
+      "line1": "Scale your ops.",
+      "line2": "Not your",
+      "line3": "spreadsheets."
+    },
+    "scene02_chaos": {
+      "durationSeconds": "3-6",
+      "frames": "90-180",
+      "eyebrow": "THE DAILY CHAOS",
+      "cards": [
+        "Where is the latest file?",
+        "Waiting on approval!",
+        "Missed another deadline."
+      ]
+    },
+    "scene03_transformation": {
+      "durationSeconds": "6-10",
+      "frames": "180-300",
+      "eyebrow": "THE STRUCTURED WAY",
+      "heading": "From chaos to clarity.",
+      "artifactTitle": "Weekly Ops Plan",
+      "conceptualNote": "Conceptual workflow illustration",
+      "rows": [
+        { "day": "MON", "task": "Inventory sync", "tag": "Auto" },
+        { "day": "WED", "task": "Vendor approvals", "tag": "Review" },
+        { "day": "FRI", "task": "Weekly summary", "tag": "Report" }
+      ]
+    },
+    "scene04_cta": {
+      "durationSeconds": "10-15",
+      "frames": "300-450",
+      "benefits": [
+        "Automate routine updates.",
+        "Track approvals in one place.",
+        "Stay ahead every week."
+      ],
+      "headlinePrimary": "Less manual chasing.",
+      "headlineAccent": "More operational focus.",
+      "ctaText": "Explore Example Brand →",
+      "ctaVerifiedFreeTier": false,
+      "domainLabel": "example.com"
+    }
+  }
+}
